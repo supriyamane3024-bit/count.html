@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+
+        }
+        h1 {
+            font-size: 50px;
+        }
+
+        body > div {
+            text-align:center;
+
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+        #count {
+            font-size: 60px;
+            margin: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <h1>count App</h1>
+    <div id="count">0</div>
+
+    <button onclick="addition()">+</button>
+    <button onclick="reset()">reset</button>
+    <button onclick="substraction()">-</button>
+    <script>
+        let count = 0;
+
+        function addition() {
+            count++;
+            document.getElementById("count").innerText = count;
+        }
+
+        function reset() {
+            count= 0;
+            document.getElementById("count").innerText = count;
+        }
+
+        function substraction() {
+            count--;
+            document.getElementById("count").innerText = count;
+        }
+    </script>
+    
+</body>
+</html>
